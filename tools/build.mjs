@@ -123,6 +123,7 @@ ${alternates}
 <dialog aria-labelledby="detail-title"></dialog>
 <div id="toast" role="status" hidden>${t.unavailable}</div>
 <script type="application/json" id="catalog">${toScript({ t, items })}</script>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>
 </html>
 `;
