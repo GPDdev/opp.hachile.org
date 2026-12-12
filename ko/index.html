@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퉁지 기회 탐색 | 연구 / 인턴십 / 해외 교류</title>
+<meta name="description" content="퉁지대 학생을 위한 연구, 인턴십, 해외 교류 정보">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://opp.hachile.org/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://opp.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://opp.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://opp.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://opp.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://opp.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://opp.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://opp.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://opp.hachile.org/it/">
+<link rel="alternate" hreflang="x-default" href="https://opp.hachile.org/">
+<link rel="icon" type="image/svg+xml" href="/assets/plane.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/campus.webp">
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/ko/"><img alt="" width="38" height="38" src="/assets/plane.svg">퉁지 기회 탐색</a>
+  <nav><a href="?view=explore" data-view="explore"><span data-icon="explore"></span>기회 찾기</a>
+<a href="?view=calendar" data-view="calendar"><span data-icon="calendar"></span>마감 일정</a>
+<a href="?view=saved" data-view="saved"><span data-icon="saved"></span>저장 목록<span id="count" hidden></span></a></nav>
+  <div class="locale menu">
+    <button type="button" id="locale" aria-label="언어 변경 — 한국어" aria-expanded="false" aria-controls="languages"><span data-icon="exchange"></span>한국어<span data-icon="down"></span></button>
+    <div class="pop" id="languages" hidden><a href="/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+<a href="/fz/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/en/" lang="en" hreflang="en">English</a>
+<a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/ko/" lang="ko" hreflang="ko" aria-current="page">한국어<span data-icon="check"></span></a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/it/" lang="it" hreflang="it">Italiano</a></div>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <h1>새로운 기회를 <em>발견하세요</em></h1>
+      <p>퉁지대 학생을 위한 연구, 인턴십, 해외 교류 정보</p>
+      <form id="search" role="search">
+        <span data-icon="search"></span><input type="search" name="q" placeholder="프로그램, 기관, 키워드 검색" aria-label="프로그램, 기관, 키워드 검색" maxlength="120" autocomplete="off">
+        <button class="primary">검색</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap content">
+    <div id="intro" hidden><h2></h2><p></p></div>
+    <div class="tools">
+      <div class="types"><button type="button" data-category="all"><span data-icon="all"></span>전체</button>
+<button type="button" data-category="research"><span data-icon="research"></span>연구</button>
+<button type="button" data-category="intern"><span data-icon="intern"></span>인턴십</button>
+<button type="button" data-category="exchange"><span data-icon="exchange"></span>해외 교류</button></div>
+      <div class="options">
+        <div class="menu">
+          <button id="filter" class="box" aria-expanded="false" aria-controls="filters"><span data-icon="filter"></span>필터<span id="badge" hidden></span></button>
+          <form id="filters" class="pop" hidden>
+            <label>지역<select name="city"><option value="">전체</option><option value="beijing">베이징</option><option value="shanghai">상하이</option><option value="geneva">스위스 제네바</option><option value="zurich">스위스 취리히</option><option value="sg">싱가포르</option><option value="world">여러 국가 및 지역</option><option value="london">영국 런던</option><option value="cambridge">영국 케임브리지</option><option value="austria">오스트리아 클로스터노이부르크</option><option value="kyoto">일본 교토</option><option value="okinawa">일본 오키나와</option><option value="espoo">핀란드 에스포</option></select></label><label>분야<select name="field"><option value="">전체</option><option value="business">경제경영</option><option value="intl">국제기구</option><option value="summer">다학제</option><option value="bio">생명과학</option><option value="stem">이공계</option><option value="ai">인공지능</option><option value="global">인문사회</option><option value="cs">컴퓨터과학</option></select></label>
+            <label class="check"><input type="checkbox" name="dated">마감일이 있는 기회만</label>
+            <div><button id="reset" type="button">필터 초기화</button><button class="primary">적용</button></div>
+          </form>
+        </div>
+        <label class="box sort"><span data-icon="sort"></span><select aria-label="정렬" id="sort"><option value="default">추천순</option><option value="soon">마감순</option></select><span data-icon="down"></span></label>
+      </div>
+    </div>
+    <div id="active" hidden></div>
+    <div id="results" aria-live="polite"></div>
+  </div>
+</main>
+<footer><div class="wrap"><span>학생이 독립적으로 정리한 정보입니다. 일정과 지원 자격은 주최 측 공고를 확인하세요.</span><span>확인일 <time datetime="2026-12-13">2026-12-13</time></span></div></footer>
+<dialog aria-labelledby="detail-title"></dialog>
+<div id="toast" role="status" hidden>저장할 수 없어 현재 페이지에서만 유지됩니다.</div>
+<script type="application/json" id="catalog">{"t":{"brand":"퉁지 기회 탐색","explore":"기회 찾기","calendar":"마감 일정","saved":"저장 목록","language":"언어 변경","headline":"새로운 기회를 ","accent":"발견하세요","sub":"퉁지대 학생을 위한 연구, 인턴십, 해외 교류 정보","placeholder":"프로그램, 기관, 키워드 검색","search":"검색","all":"전체","research":"연구","intern":"인턴십","exchange":"해외 교류","filter":"필터","sort":"정렬","default":"추천순","soon":"마감순","where":"지역","subject":"분야","any":"전체","only":"마감일이 있는 기회만","reset":"필터 초기화","apply":"적용","add":"저장","remove":"저장 취소","more":"자세히 보기","until":"마감","noDate":"마감일 미기재","rolling":"연중 접수","starts":"접수 시작","closed":"마감됨","overview":"프로그램 개요","official":"공식 공고 보기","close":"닫기","prof":"전문학위","regular":"학부 및 일반 석사","export":"캘린더에 추가","none":"검색 결과가 없습니다","clear":"검색 및 필터 지우기","empty":"아직 저장한 기회가 없습니다","local":"북마크를 누르면 이 브라우저에 저장됩니다.","dates":"마감일이 명시된 기회만 주최 측 현지 시간으로 표시합니다.","disclaimer":"학생이 독립적으로 정리한 정보입니다. 일정과 지원 자격은 주최 측 공고를 확인하세요.","checked":"확인일","unavailable":"저장할 수 없어 현재 페이지에서만 유지됩니다.","sg":"싱가포르","beijing":"베이징","world":"여러 국가 및 지역","zurich":"스위스 취리히","london":"영국 런던","shanghai":"상하이","geneva":"스위스 제네바","cambridge":"영국 케임브리지","kyoto":"일본 교토","espoo":"핀란드 에스포","okinawa":"일본 오키나와","austria":"오스트리아 클로스터노이부르크","ai":"인공지능","cs":"컴퓨터과학","stem":"이공계","business":"경제경영","bio":"생명과학","summer":"다학제","global":"인문사회","intl":"국제기구"},"items":[{"id":"nus","type":"research","logo":"nus.png","city":"sg","field":"cs","end":"2027-01-15","offset":"+08:00","url":"https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/","org":"싱가포르 국립대학교","title":"2027 컴퓨팅 여름 연구 프로그램","detail":"5월부터 10주간 컴퓨팅대학에서 연구합니다. 면접은 수시로 진행되며 주당 500싱가포르달러가 지급됩니다. 숙소는 직접 구해야 합니다."},{"id":"msra","type":"intern","logo":"microsoft.ico","city":"beijing","field":"ai","url":"https://www.microsoft.com/en-us/research/opportunity/research-intern-in-ai-safety-societal-ai-group/","org":"마이크로소프트 리서치 아시아","title":"AI 안전성 연구 인턴","detail":"컴퓨터 관련 전공 학부생과 석박사생 대상이며 최소 3개월 근무합니다. 지도교수의 서면 동의를 받고 공고에 따라 지원서와 중국어 및 영어 이력서를 제출하세요."},{"id":"sem","type":"exchange","logo":"sem.png","city":"world","field":"business","end":"2027-03-20","offset":"+08:00","additionalDeadline":"2027-03-10","url":"https://sem.tongji.edu.cn/semch/54721.html","org":"퉁지대학교 경제관리대학","title":"2027–2028 해외 교환학생","detail":"퉁지대 경제관리대학 학생 대상입니다. 2027년 가을 또는 2028년 봄 한 학기 동안 교환학생으로 공부합니다. 대학별 성적과 어학 요건을 확인하세요. 학부와 일반 석사는 3월 20일, 전문학위는 3월 10일 마감입니다."},{"id":"eth","type":"research","logo":"eth.png","city":"zurich","field":"cs","end":"2026-12-16T13:00:00+01:00","url":"https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html","org":"취리히 연방공과대학교","title":"2027 컴퓨터과학 여름 연구 장학 프로그램","detail":"컴퓨터 관련 전공 학부생과 석사생이 7월 2일부터 8월 27일까지 연구합니다. SiROP에서 영문 Europass 이력서, 성적표와 지원 동기서를 제출하세요."},{"id":"unesco","type":"intern","logo":"uns.png","city":"world","field":"intl","end":"2026-12-31","offset":"+01:00","url":"https://careers.unesco.org/job/Multiple-INTERNSHIP-All-Sectors-Bureaus/1331682557","org":"유네스코","title":"전체 부문 및 사무소 인턴 모집","detail":"인재풀 등록 후 각 부서가 필요에 따라 연락합니다. 1~6개월 무급 인턴으로 만 20세 이상이어야 합니다. 영어 또는 프랑스어에 능통하고 재학 및 최근 졸업 요건을 충족해야 합니다."},{"id":"ucl","type":"exchange","logo":"ucl4.png","city":"london","field":"summer","end":"2027-06-02","offset":"+01:00","url":"https://www.ucl.ac.uk/study/prospective-students/summer-school/how-apply","org":"유니버시티 칼리지 런던","title":"2027 여름학교 1차","detail":"1차는 6월 28일부터 7월 16일까지이며 접수순으로 심사합니다. 1차 또는 두 차수 모두 신청할 경우 6월 2일 마감입니다. 과목별 선수과목과 언어 요건을 확인하세요."},{"id":"pai","type":"research","logo":"pai.png","city":"shanghai","field":"ai","url":"https://ai.tongji.edu.cn/join.html","org":"퉁지대학교 PAI 연구센터","title":"학부생 연구 프로젝트","detail":"학부생이 감지, 위치 추정, 통신 분야의 알고리즘과 하드웨어 시제품을 연구합니다. 주제를 정한 후 센터에 문의하세요."},{"id":"cern","type":"intern","logo":"cern2.png","city":"geneva","field":"stem","end":"2027-01-21T23:59:00+01:00","url":"https://jobs.smartrecruiters.com/cern/744000159603499","org":"유럽입자물리연구소","title":"2027 여름 학생 프로그램","detail":"물리, 공학, 컴퓨터 전공 학부생과 석사생 대상입니다. 여름까지 6학기 이상 이수하고 실습 중에도 재학해야 합니다. 이력서와 재학증명서를 준비하세요."},{"id":"cam","type":"exchange","logo":"cam.png","city":"cambridge","field":"summer","archive":"2027-07-11","url":"https://www.pace.cam.ac.uk/course-type/international-summer-programme","org":"케임브리지대학교","title":"2027 국제 여름학교","detail":"7월 11일부터 8월 7일까지 만 18세 이상을 위한 다양한 강좌를 주별로 선택할 수 있습니다. 비용과 숙소는 공식 안내를 확인하세요."},{"id":"kyoto","type":"research","logo":"kyoto.png","city":"kyoto","field":"bio","end":"2027-02-01T15:00:00+09:00","url":"https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/","org":"교토대학교","title":"2027 Amgen 생명과학 여름 연구","detail":"6월 4일부터 8월 5일까지 실험실에서 연구합니다. 아시아 대학에서 1학년을 마치고 이후 한 학기 이상 남은 학부생 대상입니다. 추천서도 같은 날 마감합니다."},{"id":"agent","type":"intern","logo":"shlab.ico","city":"shanghai","field":"ai","url":"https://www.shlab.org.cn/joinus/detail/7698616396016699675?mode=campus","org":"상하이 인공지능 연구소","title":"과학 AI 에이전트 연구 인턴","detail":"과학 에이전트의 자기 개선과 강화학습을 연구합니다. Python과 PyTorch에 익숙한 대학원생 및 우수 학부생 대상입니다."},{"id":"lse","type":"exchange","logo":"lse.png","city":"london","field":"business","archive":"2027-07-26","url":"https://www.lse.ac.uk/Study-at-LSE/Summer-Schools/Summer-School/How-to-apply","org":"런던 정치경제대학교","title":"2027 사회과학 여름학교","detail":"6월 14일, 7월 5일, 7월 26일에 시작하며 각 3주 과정입니다. 강좌 수준별 선수과목과 영어 요건을 확인하세요."},{"id":"aalto","type":"research","logo":"aalto.png","city":"espoo","field":"stem","end":"2027-01-31T23:59:00+02:00","opens":"2027-01-07","url":"https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme","org":"알토대학교","title":"2027 AScI 국제 여름 연구 조교","detail":"1월 7일 접수를 시작합니다. 6~8월 핀란드에서 12주간 연구합니다. 주제를 고르고 지원 동기서와 성적표를 준비하세요."},{"id":"oist","type":"intern","logo":"oist.png","city":"okinawa","field":"stem","end":"2027-04-15T23:59:00+09:00","url":"https://www.oist.jp/admissions/research-internship/apply-research-internship","org":"오키나와 과학기술대학원대학교","title":"2027 가을 연구 인턴","detail":"2027년 10월부터 2028년 3월 사이 4~6개월간 진행합니다. 학부 졸업 전 2년 이내 학생, 석사생 및 졸업생은 자격을 확인하고 추천서가 올라온 뒤 제출하세요."},{"id":"science","type":"exchange","logo":"nus.png","city":"sg","field":"stem","season":"2027-02","archive":"2027-05-01","url":"https://www.science.nus.edu.sg/undergraduates/study-abroad-programmes/incoming/gssp/","org":"싱가포르 국립대학교","title":"2027 글로벌 과학 여름학교","detail":"6월 28일부터 7월 16일까지 수업하며 2~4월 접수 예정입니다. 타 대학 재학생으로 개강 전 두 학기 이상 이수해야 합니다."},{"id":"yang","type":"research","logo":"sjtu2.png","city":"shanghai","field":"bio","url":"https://compbio.sjtu.edu.cn/openings_cn.html","org":"상하이교통대학교","title":"학부생 생물정보학 연구","detail":"전공 무관 학부생 대상입니다. 패턴 인식 및 생물정보학 연구 주제를 확인하고 양 교수에게 이력서와 성적표를 보내세요."},{"id":"ista","type":"intern","logo":"ista.png","city":"austria","field":"stem","yearRound":true,"url":"https://phd.pages.ista.ac.at/scientific-internships/","org":"오스트리아 과학기술원","title":"연중 연구 인턴십","detail":"자연과학, 컴퓨터, 수학 분야에서 2~12개월간 진행합니다. 최소 두 달 전에 연구 책임자에게 이력서와 지원 동기, 가능한 기간을 보내세요."},{"id":"fass","type":"exchange","logo":"nus.png","city":"sg","field":"global","season":"2027-02","archive":"2027-06-29","url":"https://fass.nus.edu.sg/fasstrack/","org":"싱가포르 국립대학교","title":"2027 FASStrack 아시아 여름학교","detail":"6월 29일부터 7월 16일까지 인문사회학으로 아시아를 탐구합니다. 일부 수업은 현장 답사를 포함합니다. 2월 접수 예정입니다."}]}</script>
+</body>
+</html>

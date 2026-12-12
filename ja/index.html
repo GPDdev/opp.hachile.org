@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同済大学チャンスナビ | 研究 / インターン / 海外留学</title>
+<meta name="description" content="同済大学生のための研究・インターン・海外留学情報">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://opp.hachile.org/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://opp.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://opp.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://opp.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://opp.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://opp.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://opp.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://opp.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://opp.hachile.org/it/">
+<link rel="alternate" hreflang="x-default" href="https://opp.hachile.org/">
+<link rel="icon" type="image/svg+xml" href="/assets/plane.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/campus.webp">
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/ja/"><img alt="" width="38" height="38" src="/assets/plane.svg">同済大学チャンスナビ</a>
+  <nav><a href="?view=explore" data-view="explore"><span data-icon="explore"></span>機会を探す</a>
+<a href="?view=calendar" data-view="calendar"><span data-icon="calendar"></span>締切カレンダー</a>
+<a href="?view=saved" data-view="saved"><span data-icon="saved"></span>お気に入り<span id="count" hidden></span></a></nav>
+  <div class="locale menu">
+    <button type="button" id="locale" aria-label="言語を切り替え — 日本語" aria-expanded="false" aria-controls="languages"><span data-icon="exchange"></span>日本語<span data-icon="down"></span></button>
+    <div class="pop" id="languages" hidden><a href="/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+<a href="/fz/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/en/" lang="en" hreflang="en">English</a>
+<a href="/ja/" lang="ja" hreflang="ja" aria-current="page">日本語<span data-icon="check"></span></a>
+<a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/it/" lang="it" hreflang="it">Italiano</a></div>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <h1>次の一歩を<em>見つけよう</em></h1>
+      <p>同済大学生のための研究・インターン・海外留学情報</p>
+      <form id="search" role="search">
+        <span data-icon="search"></span><input type="search" name="q" placeholder="プログラム、機関、キーワードで検索" aria-label="プログラム、機関、キーワードで検索" maxlength="120" autocomplete="off">
+        <button class="primary">検索</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap content">
+    <div id="intro" hidden><h2></h2><p></p></div>
+    <div class="tools">
+      <div class="types"><button type="button" data-category="all"><span data-icon="all"></span>すべて</button>
+<button type="button" data-category="research"><span data-icon="research"></span>研究</button>
+<button type="button" data-category="intern"><span data-icon="intern"></span>インターン</button>
+<button type="button" data-category="exchange"><span data-icon="exchange"></span>海外留学</button></div>
+      <div class="options">
+        <div class="menu">
+          <button id="filter" class="box" aria-expanded="false" aria-controls="filters"><span data-icon="filter"></span>絞り込み<span id="badge" hidden></span></button>
+          <form id="filters" class="pop" hidden>
+            <label>場所<select name="city"><option value="">指定なし</option><option value="austria">オーストリア、クロスターノイブルク</option><option value="sg">シンガポール</option><option value="geneva">スイス、ジュネーブ</option><option value="zurich">スイス、チューリッヒ</option><option value="espoo">フィンランド、エスポー</option><option value="cambridge">英国、ケンブリッジ</option><option value="london">英国、ロンドン</option><option value="world">各国・地域</option><option value="shanghai">上海</option><option value="okinawa">日本、沖縄</option><option value="kyoto">日本、京都</option><option value="beijing">北京</option></select></label><label>分野<select name="field"><option value="">指定なし</option><option value="business">経済・経営</option><option value="intl">国際機関</option><option value="cs">情報科学</option><option value="ai">人工知能</option><option value="global">人文・社会科学</option><option value="bio">生命科学</option><option value="summer">分野横断</option><option value="stem">理工系</option></select></label>
+            <label class="check"><input type="checkbox" name="dated">締切日があるもののみ</label>
+            <div><button id="reset" type="button">条件をリセット</button><button class="primary">適用</button></div>
+          </form>
+        </div>
+        <label class="box sort"><span data-icon="sort"></span><select aria-label="並べ替え" id="sort"><option value="default">おすすめ順</option><option value="soon">締切順</option></select><span data-icon="down"></span></label>
+      </div>
+    </div>
+    <div id="active" hidden></div>
+    <div id="results" aria-live="polite"></div>
+  </div>
+</main>
+<footer><div class="wrap"><span>学生が独自にまとめた情報です。日程と応募条件は主催者の案内をご確認ください。</span><span>最終確認 <time datetime="2026-12-13">2026-12-13</time></span></div></footer>
+<dialog aria-labelledby="detail-title"></dialog>
+<div id="toast" role="status" hidden>保存できないため、このページ内でのみ有効です。</div>
+<script type="application/json" id="catalog">{"t":{"brand":"同済大学チャンスナビ","explore":"機会を探す","calendar":"締切カレンダー","saved":"お気に入り","language":"言語を切り替え","headline":"次の一歩を","accent":"見つけよう","sub":"同済大学生のための研究・インターン・海外留学情報","placeholder":"プログラム、機関、キーワードで検索","search":"検索","all":"すべて","research":"研究","intern":"インターン","exchange":"海外留学","filter":"絞り込み","sort":"並べ替え","default":"おすすめ順","soon":"締切順","where":"場所","subject":"分野","any":"指定なし","only":"締切日があるもののみ","reset":"条件をリセット","apply":"適用","add":"お気に入りに追加","remove":"お気に入りから削除","more":"詳細を見る","until":"締切","noDate":"締切の記載なし","rolling":"通年受付","starts":"受付開始","closed":"受付終了","overview":"概要","official":"公式情報を見る","close":"閉じる","prof":"専門職学位","regular":"学部・研究型修士","export":"カレンダーに追加","none":"該当する機会がありません","clear":"検索と条件をクリア","empty":"まだお気に入りはありません","local":"ブックマークはこのブラウザーに保存されます。","dates":"締切が明示されたもののみ、主催者の現地時間で表示します。","disclaimer":"学生が独自にまとめた情報です。日程と応募条件は主催者の案内をご確認ください。","checked":"最終確認","unavailable":"保存できないため、このページ内でのみ有効です。","sg":"シンガポール","beijing":"北京","world":"各国・地域","zurich":"スイス、チューリッヒ","london":"英国、ロンドン","shanghai":"上海","geneva":"スイス、ジュネーブ","cambridge":"英国、ケンブリッジ","kyoto":"日本、京都","espoo":"フィンランド、エスポー","okinawa":"日本、沖縄","austria":"オーストリア、クロスターノイブルク","ai":"人工知能","cs":"情報科学","stem":"理工系","business":"経済・経営","bio":"生命科学","summer":"分野横断","global":"人文・社会科学","intl":"国際機関"},"items":[{"id":"nus","type":"research","logo":"nus.png","city":"sg","field":"cs","end":"2027-01-15","offset":"+08:00","url":"https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/","org":"シンガポール国立大学","title":"情報学部サマーリサーチ 2027","detail":"5月から10週間、情報学部で研究に参加します。面接は随時行われ、週500シンガポールドルの手当が支給されます。住居は各自で手配します。"},{"id":"msra","type":"intern","logo":"microsoft.ico","city":"beijing","field":"ai","url":"https://www.microsoft.com/en-us/research/opportunity/research-intern-in-ai-safety-societal-ai-group/","org":"マイクロソフトリサーチアジア","title":"AI安全性研究インターン","detail":"情報系の学部生・大学院生が対象で、期間は3か月以上です。指導教員の書面による許可を得て、募集要項に従い申請書と中英両言語の履歴書を提出します。"},{"id":"sem","type":"exchange","logo":"sem.png","city":"world","field":"business","end":"2027-03-20","offset":"+08:00","additionalDeadline":"2027-03-10","url":"https://sem.tongji.edu.cn/semch/54721.html","org":"同済大学経済管理学院","title":"2027–2028年度 海外交換留学","detail":"同済大学経済管理学院の学生向け。2027年秋または2028年春の1学期間、提携校で学びます。語学・成績要件は大学別です。学部・研究型修士は3月20日、専門職学位は3月10日締切です。"},{"id":"eth","type":"research","logo":"eth.png","city":"zurich","field":"cs","end":"2026-12-16T13:00:00+01:00","url":"https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html","org":"チューリッヒ工科大学","title":"2027年 情報科学サマー研究奨学金","detail":"7月2日から8月27日まで情報科学科で研究します。情報系の学部生・修士学生が対象です。SiROPで英文のEuropass履歴書、成績証明書と志望動機書を提出します。"},{"id":"unesco","type":"intern","logo":"uns.png","city":"world","field":"intl","end":"2026-12-31","offset":"+01:00","url":"https://careers.unesco.org/job/Multiple-INTERNSHIP-All-Sectors-Bureaus/1331682557","org":"ユネスコ","title":"全部門・事務所インターン登録","detail":"候補者登録後、各部門が必要に応じて連絡します。1～6か月の無給実習です。20歳以上で英語またはフランス語に堪能な在学生・既卒者が対象です。学年・卒業時期の要件を確認してください。"},{"id":"ucl","type":"exchange","logo":"ucl4.png","city":"london","field":"summer","end":"2027-06-02","offset":"+01:00","url":"https://www.ucl.ac.uk/study/prospective-students/summer-school/how-apply","org":"ユニバーシティ・カレッジ・ロンドン","title":"2027年サマースクール第1期","detail":"第1期は6月28日から7月16日まで。先着順で審査されます。第1期のみ、または両期の申請は6月2日までです。科目の履修条件と語学要件を確認してください。"},{"id":"pai","type":"research","logo":"pai.png","city":"shanghai","field":"ai","url":"https://ai.tongji.edu.cn/join.html","org":"同済大学 PAI 研究センター","title":"学部生向け研究実習","detail":"学部生向け。センシング・測位・通信のアルゴリズムや試作機を研究します。テーマを選び、センターに問い合わせてください。"},{"id":"cern","type":"intern","logo":"cern2.png","city":"geneva","field":"stem","end":"2027-01-21T23:59:00+01:00","url":"https://jobs.smartrecruiters.com/cern/744000159603499","org":"欧州原子核研究機構","title":"2027年 夏季学生プログラム","detail":"物理・工学・情報系の学部生と修士学生が対象です。夏までに6学期以上を修了し、期間中も在籍すること。履歴書と在学証明書を準備してください。"},{"id":"cam","type":"exchange","logo":"cam.png","city":"cambridge","field":"summer","archive":"2027-07-11","url":"https://www.pace.cam.ac.uk/course-type/international-summer-programme","org":"ケンブリッジ大学","title":"国際サマースクール 2027","detail":"7月11日～8月7日。18歳以上が対象で、幅広い分野から週ごとに選べます。学費と寮については公式案内を確認してください。"},{"id":"kyoto","type":"research","logo":"kyoto.png","city":"kyoto","field":"bio","end":"2027-02-01T15:00:00+09:00","url":"https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/","org":"京都大学","title":"Amgen 生命科学研究プログラム 2027","detail":"6月4日～8月5日の実験研究。アジアの大学で1年次を修了し、終了後も1学期以上在学する学部生が対象です。推薦状も同じ締切です。"},{"id":"agent","type":"intern","logo":"shlab.ico","city":"shanghai","field":"ai","url":"https://www.shlab.org.cn/joinus/detail/7698616396016699675?mode=campus","org":"上海人工知能研究所","title":"科学研究AIエージェント開発インターン","detail":"科学研究エージェントの自己改善と強化学習を研究します。PythonとPyTorchが使える大学院生と優秀な学部生が対象です。"},{"id":"lse","type":"exchange","logo":"lse.png","city":"london","field":"business","archive":"2027-07-26","url":"https://www.lse.ac.uk/Study-at-LSE/Summer-Schools/Summer-School/How-to-apply","org":"ロンドン・スクール・オブ・エコノミクス","title":"社会科学サマースクール 2027","detail":"6月14日、7月5日、7月26日に始まる各3週間のコースです。レベルごとに履修条件と英語要件を確認してください。"},{"id":"aalto","type":"research","logo":"aalto.png","city":"espoo","field":"stem","end":"2027-01-31T23:59:00+02:00","opens":"2027-01-07","url":"https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme","org":"アールト大学","title":"AScI 夏季研究助手 2027","detail":"1月7日受付開始。6～8月にフィンランドで12週間研究します。テーマを選び、志望動機書と成績証明書を準備してください。"},{"id":"oist","type":"intern","logo":"oist.png","city":"okinawa","field":"stem","end":"2027-04-15T23:59:00+09:00","url":"https://www.oist.jp/admissions/research-internship/apply-research-internship","org":"沖縄科学技術大学院大学","title":"2027年秋 リサーチインターン","detail":"2027年10月～2028年3月のうち4～6か月。卒業前2年以内の学部生、修士学生、既卒者は応募資格を確認し、推薦状の提出後に申請してください。"},{"id":"science","type":"exchange","logo":"nus.png","city":"sg","field":"stem","season":"2027-02","archive":"2027-05-01","url":"https://www.science.nus.edu.sg/undergraduates/study-abroad-programmes/incoming/gssp/","org":"シンガポール国立大学","title":"グローバル科学サマーコース 2027","detail":"6月28日～7月16日開講、2～4月に申請受付予定。他大学に在学し、開講までに2学期以上修了していること。"},{"id":"yang","type":"research","logo":"sjtu2.png","city":"shanghai","field":"bio","url":"https://compbio.sjtu.edu.cn/openings_cn.html","org":"上海交通大学","title":"学部生のための生命情報科学研究","detail":"専攻不問の学部生向け。パターン認識・生命情報科学の研究テーマを確認し、履歴書と成績証明書を楊先生に送ってください。"},{"id":"ista","type":"intern","logo":"ista.png","city":"austria","field":"stem","yearRound":true,"url":"https://phd.pages.ista.ac.at/scientific-internships/","org":"オーストリア科学技術研究所","title":"通年研究インターン","detail":"自然科学・情報・数学系で2～12か月。2か月以上前に履歴書、志望理由、参加可能日を研究室責任者に送ります。"},{"id":"fass","type":"exchange","logo":"nus.png","city":"sg","field":"global","season":"2027-02","archive":"2027-06-29","url":"https://fass.nus.edu.sg/fasstrack/","org":"シンガポール国立大学","title":"FASStrack アジア夏季講座 2027","detail":"6月29日～7月16日、人文・社会科学からアジアを学びます。一部に現地調査があります。2月に受付開始予定です。"}]}</script>
+</body>
+</html>

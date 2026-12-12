@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同济机会站 | 科研项目 / 实习岗位 / 海外交流</title>
+<meta name="description" content="为同济学子汇集科研、实习与海外交流机会">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://opp.hachile.org/">
+<link rel="alternate" hreflang="zh-Hans" href="https://opp.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://opp.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://opp.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://opp.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://opp.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://opp.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://opp.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://opp.hachile.org/it/">
+<link rel="alternate" hreflang="x-default" href="https://opp.hachile.org/">
+<link rel="icon" type="image/svg+xml" href="/assets/plane.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/campus.webp">
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/"><img alt="" width="38" height="38" src="/assets/plane.svg">同济机会站</a>
+  <nav><a href="?view=explore" data-view="explore"><span data-icon="explore"></span>探索机会</a>
+<a href="?view=calendar" data-view="calendar"><span data-icon="calendar"></span>截止日历</a>
+<a href="?view=saved" data-view="saved"><span data-icon="saved"></span>我的收藏<span id="count" hidden></span></a></nav>
+  <div class="locale menu">
+    <button type="button" id="locale" aria-label="切换语言 — 简体中文" aria-expanded="false" aria-controls="languages"><span data-icon="exchange"></span>简体中文<span data-icon="down"></span></button>
+    <div class="pop" id="languages" hidden><a href="/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文<span data-icon="check"></span></a>
+<a href="/fz/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/en/" lang="en" hreflang="en">English</a>
+<a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr">Français</a>
+<a href="/it/" lang="it" hreflang="it">Italiano</a></div>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <h1>发现你的<em>下一站</em></h1>
+      <p>为同济学子汇集科研、实习与海外交流机会</p>
+      <form id="search" role="search">
+        <span data-icon="search"></span><input type="search" name="q" placeholder="搜索项目、机构或关键词" aria-label="搜索项目、机构或关键词" maxlength="120" autocomplete="off">
+        <button class="primary">搜索</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap content">
+    <div id="intro" hidden><h2></h2><p></p></div>
+    <div class="tools">
+      <div class="types"><button type="button" data-category="all"><span data-icon="all"></span>全部机会</button>
+<button type="button" data-category="research"><span data-icon="research"></span>科研项目</button>
+<button type="button" data-category="intern"><span data-icon="intern"></span>实习岗位</button>
+<button type="button" data-category="exchange"><span data-icon="exchange"></span>海外交流</button></div>
+      <div class="options">
+        <div class="menu">
+          <button id="filter" class="box" aria-expanded="false" aria-controls="filters"><span data-icon="filter"></span>筛选<span id="badge" hidden></span></button>
+          <form id="filters" class="pop" hidden>
+            <label>项目地点<select name="city"><option value="">不限</option><option value="austria">奥地利，克洛斯特新堡</option><option value="beijing">北京</option><option value="world">多个国家和地区</option><option value="espoo">芬兰，埃斯波</option><option value="okinawa">日本，冲绳</option><option value="kyoto">日本，京都</option><option value="geneva">瑞士，日内瓦</option><option value="zurich">瑞士，苏黎世</option><option value="shanghai">上海</option><option value="sg">新加坡</option><option value="cambridge">英国，剑桥</option><option value="london">英国，伦敦</option></select></label><label>学科方向<select name="field"><option value="">不限</option><option value="intl">国际组织</option><option value="cs">计算机科学</option><option value="business">经济管理</option><option value="stem">理工科</option><option value="ai">人工智能</option><option value="global">人文社科</option><option value="bio">生命科学</option><option value="summer">综合学科</option></select></label>
+            <label class="check"><input type="checkbox" name="dated">仅看有明确截止日的机会</label>
+            <div><button id="reset" type="button">重置筛选</button><button class="primary">应用</button></div>
+          </form>
+        </div>
+        <label class="box sort"><span data-icon="sort"></span><select aria-label="排序" id="sort"><option value="default">推荐排序</option><option value="soon">截止时间</option></select><span data-icon="down"></span></label>
+      </div>
+    </div>
+    <div id="active" hidden></div>
+    <div id="results" aria-live="polite"></div>
+  </div>
+</main>
+<footer><div class="wrap"><span>学生独立整理，申请要求和时间以主办方通知为准。</span><span>信息核对 <time datetime="2026-12-13">2026-12-13</time></span></div></footer>
+<dialog aria-labelledby="detail-title"></dialog>
+<div id="toast" role="status" hidden>此浏览器无法保存收藏，当前页面仍可使用。</div>
+<script type="application/json" id="catalog">{"t":{"brand":"同济机会站","explore":"探索机会","calendar":"截止日历","saved":"我的收藏","language":"切换语言","headline":"发现你的","accent":"下一站","sub":"为同济学子汇集科研、实习与海外交流机会","placeholder":"搜索项目、机构或关键词","search":"搜索","all":"全部机会","research":"科研项目","intern":"实习岗位","exchange":"海外交流","filter":"筛选","sort":"排序","default":"推荐排序","soon":"截止时间","where":"项目地点","subject":"学科方向","any":"不限","only":"仅看有明确截止日的机会","reset":"重置筛选","apply":"应用","add":"收藏","remove":"取消收藏","more":"查看详情","until":"截止","noDate":"未注明截止日","rolling":"全年申请","starts":"开放申请","closed":"已截止","overview":"项目介绍","official":"查看官方通知","close":"关闭","prof":"专业学位","regular":"本科生、普研生","export":"添加到日历","none":"没有找到匹配的机会","clear":"清除搜索和筛选","empty":"还没有收藏的机会","local":"点击书签即可收藏，记录保存在当前浏览器。","dates":"仅列出有明确截止日的机会，时间以主办方所在地为准。","disclaimer":"学生独立整理，申请要求和时间以主办方通知为准。","checked":"信息核对","unavailable":"此浏览器无法保存收藏，当前页面仍可使用。","sg":"新加坡","beijing":"北京","world":"多个国家和地区","zurich":"瑞士，苏黎世","london":"英国，伦敦","shanghai":"上海","geneva":"瑞士，日内瓦","cambridge":"英国，剑桥","kyoto":"日本，京都","espoo":"芬兰，埃斯波","okinawa":"日本，冲绳","austria":"奥地利，克洛斯特新堡","ai":"人工智能","cs":"计算机科学","stem":"理工科","business":"经济管理","bio":"生命科学","summer":"综合学科","global":"人文社科","intl":"国际组织"},"items":[{"id":"nus","type":"research","logo":"nus.png","city":"sg","field":"cs","end":"2027-01-15","offset":"+08:00","url":"https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/","org":"新加坡国立大学","title":"计算机学院暑期科研计划 2027","detail":"5 月起在计算机学院参与为期 10 周的研究。提交后分批面试，每周津贴 500 新元，需自行安排住宿。"},{"id":"msra","type":"intern","logo":"microsoft.ico","city":"beijing","field":"ai","url":"https://www.microsoft.com/en-us/research/opportunity/research-intern-in-ai-safety-societal-ai-group/","org":"微软亚洲研究院","title":"人工智能安全研究实习生","detail":"面向计算机及相关专业本硕博学生，实习至少 3 个月。需导师书面同意，按招聘页说明提交申请表和中英文简历。"},{"id":"sem","type":"exchange","logo":"sem.png","city":"world","field":"business","end":"2027-03-20","offset":"+08:00","additionalDeadline":"2027-03-10","url":"https://sem.tongji.edu.cn/semch/54721.html","org":"同济大学经济与管理学院","title":"2027–2028 学年海外交换项目","detail":"同济经管学生可申请 2027 年秋季或 2028 年春季的非学位交换。请对照院校表确认语言和成绩要求。本科生、普研生 3 月 20 日截止，专业学位学生须在 3 月 10 日前提交。"},{"id":"eth","type":"research","logo":"eth.png","city":"zurich","field":"cs","end":"2026-12-16T13:00:00+01:00","url":"https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html","org":"苏黎世联邦理工学院","title":"计算机暑期研究奖学金 2027","detail":"7 月 2 日至 8 月 27 日在计算机系开展研究。面向计算机及相关专业本科生和硕士生。通过 SiROP 提交英文 Europass 简历、成绩单和动机信。"},{"id":"unesco","type":"intern","logo":"uns.png","city":"world","field":"intl","end":"2026-12-31","offset":"+01:00","url":"https://careers.unesco.org/job/Multiple-INTERNSHIP-All-Sectors-Bureaus/1331682557","org":"联合国教科文组织","title":"各部门及办事处实习生招募","detail":"申请进入实习人才库，由各团队按需联系，实习期 1 至 6 个月，无薪。申请者须年满 20 岁，能熟练使用英语或法语，并符合在读或近期毕业要求。"},{"id":"ucl","type":"exchange","logo":"ucl4.png","city":"london","field":"summer","end":"2027-06-02","offset":"+01:00","url":"https://www.ucl.ac.uk/study/prospective-students/summer-school/how-apply","org":"伦敦大学学院","title":"2027 夏校第一期","detail":"第一期为 6 月 28 日至 7 月 16 日，按申请顺序审理。只报第一期或连报两期均在 6 月 2 日截止。选课前请查看先修课和语言要求。"},{"id":"pai","type":"research","logo":"pai.png","city":"shanghai","field":"ai","url":"https://ai.tongji.edu.cn/join.html","org":"同济大学 PAI 研究中心","title":"本科生科研实践","detail":"本科生可参与智能感知、定位与通信研究，尝试算法设计或硬件原型开发。选好方向后通过中心的联系页面咨询。"},{"id":"cern","type":"intern","logo":"cern2.png","city":"geneva","field":"stem","end":"2027-01-21T23:59:00+01:00","url":"https://jobs.smartrecruiters.com/cern/744000159603499","org":"欧洲核子研究中心","title":"2027 暑期学生项目","detail":"面向物理、工程和计算机等专业本硕学生。到暑期须已完成至少六个学期，项目期间保持在读。准备简历与在读证明。"},{"id":"cam","type":"exchange","logo":"cam.png","city":"cambridge","field":"summer","archive":"2027-07-11","url":"https://www.pace.cam.ac.uk/course-type/international-summer-programme","org":"剑桥大学","title":"国际暑期课程 2027","detail":"7 月 11 日至 8 月 7 日开放多学科课程，面向年满 18 岁的学习者。可按周选课，住宿和费用见项目页面。"},{"id":"kyoto","type":"research","logo":"kyoto.png","city":"kyoto","field":"bio","end":"2027-02-01T15:00:00+09:00","url":"https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/","org":"京都大学","title":"Amgen 生命科学暑期研究 2027","detail":"6 月 4 日至 8 月 5 日在京都开展实验研究。面向亚洲高校本科生，至少完成大一且暑期后仍有一学期在读。推荐信同日截止。"},{"id":"agent","type":"intern","logo":"shlab.ico","city":"shanghai","field":"ai","url":"https://www.shlab.org.cn/joinus/detail/7698616396016699675?mode=campus","org":"上海人工智能实验室","title":"科学智能体算法研究实习生","detail":"研究科学智能体的自我改进和强化学习，需熟悉 Python 与 PyTorch。面向硕博研究生及优秀本科生。"},{"id":"lse","type":"exchange","logo":"lse.png","city":"london","field":"business","archive":"2027-07-26","url":"https://www.lse.ac.uk/Study-at-LSE/Summer-Schools/Summer-School/How-to-apply","org":"伦敦政治经济学院","title":"社会科学暑期学校 2027","detail":"三期课程分别于 6 月 14 日、7 月 5 日和 7 月 26 日开课，每期三周。按课程级别核对先修课及英语要求。"},{"id":"aalto","type":"research","logo":"aalto.png","city":"espoo","field":"stem","end":"2027-01-31T23:59:00+02:00","opens":"2027-01-07","url":"https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme","org":"阿尔托大学","title":"AScI 国际暑期科研助理 2027","detail":"1 月 7 日开放申请，6 至 8 月在芬兰参加 12 周研究。按项目清单选题，提前准备申请信与成绩单。"},{"id":"oist","type":"intern","logo":"oist.png","city":"okinawa","field":"stem","end":"2027-04-15T23:59:00+09:00","url":"https://www.oist.jp/admissions/research-internship/apply-research-internship","org":"冲绳科学技术大学院大学","title":"2027 秋季研究实习","detail":"2027 年 10 月至 2028 年 3 月间开展 4 至 6 个月研究。本科最后两年学生、硕士生和毕业生可查阅资格要求。提交前请确认推荐信已上传。"},{"id":"science","type":"exchange","logo":"nus.png","city":"sg","field":"stem","season":"2027-02","archive":"2027-05-01","url":"https://www.science.nus.edu.sg/undergraduates/study-abroad-programmes/incoming/gssp/","org":"新加坡国立大学","title":"全球科学暑期课程 2027","detail":"6 月 28 日至 7 月 16 日开课，计划于 2 至 4 月接受申请。外校在读生开课前至少须完成两个学期。"},{"id":"yang","type":"research","logo":"sjtu2.png","city":"shanghai","field":"bio","url":"https://compbio.sjtu.edu.cn/openings_cn.html","org":"上海交通大学","title":"生物信息学课题组本科生科研","detail":"模式识别与生物信息学研究组接受各专业本科生咨询。阅读在研课题后，将简历和成绩单发给杨老师。"},{"id":"ista","type":"intern","logo":"ista.png","city":"austria","field":"stem","yearRound":true,"url":"https://phd.pages.ista.ac.at/scientific-internships/","org":"奥地利科学技术研究院","title":"全年开放科学研究实习","detail":"自然科学、计算机或数学等方向，时长 2 至 12 个月。至少提前两个月直接联系课题组负责人，附简历、动机和可到岗时间。"},{"id":"fass","type":"exchange","logo":"nus.png","city":"sg","field":"global","season":"2027-02","archive":"2027-06-29","url":"https://fass.nus.edu.sg/fasstrack/","org":"新加坡国立大学","title":"FASStrack 亚洲研究夏校 2027","detail":"6 月 29 日至 7 月 16 日，从人文与社会科学角度了解亚洲，部分课程包含实地考察。申请预计 2 月开始。"}]}</script>
+</body>
+</html>

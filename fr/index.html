@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunités Tongji | Recherche / Stages / Échanges</title>
+<meta name="description" content="Recherche, stages et échanges pour les étudiants de Tongji">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://opp.hachile.org/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://opp.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://opp.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://opp.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://opp.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://opp.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://opp.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://opp.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://opp.hachile.org/it/">
+<link rel="alternate" hreflang="x-default" href="https://opp.hachile.org/">
+<link rel="icon" type="image/svg+xml" href="/assets/plane.svg">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/campus.webp">
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/fr/"><img alt="" width="38" height="38" src="/assets/plane.svg">Opportunités Tongji</a>
+  <nav><a href="?view=explore" data-view="explore"><span data-icon="explore"></span>Explorer</a>
+<a href="?view=calendar" data-view="calendar"><span data-icon="calendar"></span>Échéances</a>
+<a href="?view=saved" data-view="saved"><span data-icon="saved"></span>Favoris<span id="count" hidden></span></a></nav>
+  <div class="locale menu">
+    <button type="button" id="locale" aria-label="Changer de langue — Français" aria-expanded="false" aria-controls="languages"><span data-icon="exchange"></span>Français<span data-icon="down"></span></button>
+    <div class="pop" id="languages" hidden><a href="/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+<a href="/fz/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+<a href="/en/" lang="en" hreflang="en">English</a>
+<a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+<a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+<a href="/de/" lang="de" hreflang="de">Deutsch</a>
+<a href="/fr/" lang="fr" hreflang="fr" aria-current="page">Français<span data-icon="check"></span></a>
+<a href="/it/" lang="it" hreflang="it">Italiano</a></div>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <h1>Trouvez votre <em>voie</em></h1>
+      <p>Recherche, stages et échanges pour les étudiants de Tongji</p>
+      <form id="search" role="search">
+        <span data-icon="search"></span><input type="search" name="q" placeholder="Programme, établissement ou mot-clé" aria-label="Programme, établissement ou mot-clé" maxlength="120" autocomplete="off">
+        <button class="primary">Rechercher</button>
+      </form>
+    </div>
+  </section>
+  <div class="wrap content">
+    <div id="intro" hidden><h2></h2><p></p></div>
+    <div class="tools">
+      <div class="types"><button type="button" data-category="all"><span data-icon="all"></span>Tout</button>
+<button type="button" data-category="research"><span data-icon="research"></span>Recherche</button>
+<button type="button" data-category="intern"><span data-icon="intern"></span>Stages</button>
+<button type="button" data-category="exchange"><span data-icon="exchange"></span>Échanges</button></div>
+      <div class="options">
+        <div class="menu">
+          <button id="filter" class="box" aria-expanded="false" aria-controls="filters"><span data-icon="filter"></span>Filtres<span id="badge" hidden></span></button>
+          <form id="filters" class="pop" hidden>
+            <label>Lieu<select name="city"><option value="">Tous</option><option value="cambridge">Cambridge, Royaume-Uni</option><option value="espoo">Espoo, Finlande</option><option value="geneva">Genève, Suisse</option><option value="austria">Klosterneuburg, Autriche</option><option value="kyoto">Kyoto, Japon</option><option value="london">Londres, Royaume-Uni</option><option value="world">Monde entier</option><option value="okinawa">Okinawa, Japon</option><option value="beijing">Pékin</option><option value="shanghai">Shanghai</option><option value="sg">Singapour</option><option value="zurich">Zurich, Suisse</option></select></label><label>Domaine<select name="field"><option value="">Tous</option><option value="business">Économie et gestion</option><option value="cs">Informatique</option><option value="ai">Intelligence artificielle</option><option value="intl">Organisations internationales</option><option value="summer">Pluridisciplinaire</option><option value="bio">Sciences de la vie</option><option value="stem">Sciences et technologie</option><option value="global">Sciences humaines</option></select></label>
+            <label class="check"><input type="checkbox" name="dated">Avec date limite uniquement</label>
+            <div><button id="reset" type="button">Réinitialiser</button><button class="primary">Appliquer</button></div>
+          </form>
+        </div>
+        <label class="box sort"><span data-icon="sort"></span><select aria-label="Trier" id="sort"><option value="default">Sélection</option><option value="soon">Date limite</option></select><span data-icon="down"></span></label>
+      </div>
+    </div>
+    <div id="active" hidden></div>
+    <div id="results" aria-live="polite"></div>
+  </div>
+</main>
+<footer><div class="wrap"><span>Projet étudiant indépendant. Consultez les dates et conditions auprès des organisateurs.</span><span>Vérifié le <time datetime="2026-12-13">2026-12-13</time></span></div></footer>
+<dialog aria-labelledby="detail-title"></dialog>
+<div id="toast" role="status" hidden>Stockage indisponible. Favoris valables sur cette page uniquement.</div>
+<script type="application/json" id="catalog">{"t":{"brand":"Opportunités Tongji","explore":"Explorer","calendar":"Échéances","saved":"Favoris","language":"Changer de langue","headline":"Trouvez votre ","accent":"voie","sub":"Recherche, stages et échanges pour les étudiants de Tongji","placeholder":"Programme, établissement ou mot-clé","search":"Rechercher","all":"Tout","research":"Recherche","intern":"Stages","exchange":"Échanges","filter":"Filtres","sort":"Trier","default":"Sélection","soon":"Date limite","where":"Lieu","subject":"Domaine","any":"Tous","only":"Avec date limite uniquement","reset":"Réinitialiser","apply":"Appliquer","add":"Ajouter aux favoris","remove":"Retirer des favoris","more":"Voir le détail","until":"Date limite","noDate":"Date non précisée","rolling":"Toute l’année","starts":"Ouverture","closed":"Clôturé","overview":"Présentation","official":"Voir l’annonce officielle","close":"Fermer","prof":"Filière professionnelle","regular":"Licence et master recherche","export":"Ajouter au calendrier","none":"Aucun résultat","clear":"Effacer la recherche et les filtres","empty":"Aucun favori pour le moment","local":"Le signet enregistre vos favoris dans ce navigateur.","dates":"Seules les dates confirmées figurent ici, à l’heure locale de l’organisateur.","disclaimer":"Projet étudiant indépendant. Consultez les dates et conditions auprès des organisateurs.","checked":"Vérifié le","unavailable":"Stockage indisponible. Favoris valables sur cette page uniquement.","sg":"Singapour","beijing":"Pékin","world":"Monde entier","zurich":"Zurich, Suisse","london":"Londres, Royaume-Uni","shanghai":"Shanghai","geneva":"Genève, Suisse","cambridge":"Cambridge, Royaume-Uni","kyoto":"Kyoto, Japon","espoo":"Espoo, Finlande","okinawa":"Okinawa, Japon","austria":"Klosterneuburg, Autriche","ai":"Intelligence artificielle","cs":"Informatique","stem":"Sciences et technologie","business":"Économie et gestion","bio":"Sciences de la vie","summer":"Pluridisciplinaire","global":"Sciences humaines","intl":"Organisations internationales"},"items":[{"id":"nus","type":"research","logo":"nus.png","city":"sg","field":"cs","end":"2027-01-15","offset":"+08:00","url":"https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/","org":"Université nationale de Singapour","title":"Stage d’été en informatique 2027","detail":"Dix semaines de recherche à partir de mai. Les entretiens ont lieu au fil des candidatures. L’indemnité est de 500 SGD par semaine. Le logement est à organiser soi-même."},{"id":"msra","type":"intern","logo":"microsoft.ico","city":"beijing","field":"ai","url":"https://www.microsoft.com/en-us/research/opportunity/research-intern-in-ai-safety-societal-ai-group/","org":"Microsoft Research Asia","title":"Stage de recherche en sécurité de l’IA","detail":"Pour les étudiants en informatique ou domaine voisin, de la licence au doctorat. Durée minimale de trois mois. Prévoir l’accord écrit de l’encadrant, le formulaire et un CV en chinois et en anglais."},{"id":"sem","type":"exchange","logo":"sem.png","city":"world","field":"business","end":"2027-03-20","offset":"+08:00","additionalDeadline":"2027-03-10","url":"https://sem.tongji.edu.cn/semch/54721.html","org":"Université Tongji, SEM","title":"Échange universitaire 2027–2028","detail":"Un semestre d’échange en automne 2027 ou au printemps 2028 pour les étudiants de Tongji SEM. Vérifiez le niveau de langue et les notes exigés par chaque partenaire. Date limite le 20 mars en licence et master recherche, le 10 mars en filière professionnelle."},{"id":"eth","type":"research","logo":"eth.png","city":"zurich","field":"cs","end":"2026-12-16T13:00:00+01:00","url":"https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html","org":"EPF de Zurich","title":"Bourse de recherche d’été 2027","detail":"Du 2 juillet au 27 août au département d’informatique, pour les étudiants de licence ou master en informatique ou domaine voisin. Déposez sur SiROP un CV Europass en anglais, vos notes et une lettre de motivation."},{"id":"unesco","type":"intern","logo":"uns.png","city":"world","field":"intl","end":"2026-12-31","offset":"+01:00","url":"https://careers.unesco.org/job/Multiple-INTERNSHIP-All-Sectors-Bureaus/1331682557","org":"UNESCO","title":"Candidatures de stage tous secteurs","detail":"Les équipes sélectionnent dans un vivier pour des stages non rémunérés de un à six mois. Avoir au moins 20 ans, maîtriser l’anglais ou le français et remplir les conditions d’études ou de diplôme récent."},{"id":"ucl","type":"exchange","logo":"ucl4.png","city":"london","field":"summer","end":"2027-06-02","offset":"+01:00","url":"https://www.ucl.ac.uk/study/prospective-students/summer-school/how-apply","org":"University College London","title":"École d’été 2027, première session","detail":"Du 28 juin au 16 juillet. Les dossiers sont traités par ordre d’arrivée. Date limite le 2 juin pour la première session ou les deux. Vérifiez les prérequis et le niveau de langue."},{"id":"pai","type":"research","logo":"pai.png","city":"shanghai","field":"ai","url":"https://ai.tongji.edu.cn/join.html","org":"Université Tongji, PAI","title":"Projets de recherche en licence","detail":"En licence, développez des algorithmes ou prototypes en détection, localisation et communication. Choisissez un sujet et contactez le centre."},{"id":"cern","type":"intern","logo":"cern2.png","city":"geneva","field":"stem","end":"2027-01-21T23:59:00+01:00","url":"https://jobs.smartrecruiters.com/cern/744000159603499","org":"CERN","title":"Programme d’été pour étudiants 2027","detail":"En licence ou master de physique, ingénierie ou informatique. Avoir validé six semestres avant l’été et rester inscrit pendant le programme. Prévoir CV et certificat de scolarité."},{"id":"cam","type":"exchange","logo":"cam.png","city":"cambridge","field":"summer","archive":"2027-07-11","url":"https://www.pace.cam.ac.uk/course-type/international-summer-programme","org":"Université de Cambridge","title":"Université internationale d’été 2027","detail":"Du 11 juillet au 7 août, choisissez vos cours à la semaine dès 18 ans. Consultez le programme pour les tarifs et le logement en collège."},{"id":"kyoto","type":"research","logo":"kyoto.png","city":"kyoto","field":"bio","end":"2027-02-01T15:00:00+09:00","url":"https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/","org":"Université de Kyoto","title":"Amgen Scholars en sciences de la vie 2027","detail":"Recherche en laboratoire du 4 juin au 5 août. En licence dans une université asiatique, avoir validé la première année avec un semestre restant après l’été. Même date limite pour les recommandations."},{"id":"agent","type":"intern","logo":"shlab.ico","city":"shanghai","field":"ai","url":"https://www.shlab.org.cn/joinus/detail/7698616396016699675?mode=campus","org":"Shanghai AI Laboratory","title":"Stage en recherche sur les agents d’IA","detail":"Étudiez l’auto-amélioration et l’apprentissage par renforcement des agents scientifiques. Pour étudiants en master, doctorat ou excellents profils de licence maîtrisant Python et PyTorch."},{"id":"lse","type":"exchange","logo":"lse.png","city":"london","field":"business","archive":"2027-07-26","url":"https://www.lse.ac.uk/Study-at-LSE/Summer-Schools/Summer-School/How-to-apply","org":"London School of Economics","title":"École d’été en sciences sociales 2027","detail":"Trois sessions de trois semaines à partir du 14 juin, du 5 juillet et du 26 juillet. Vérifiez les prérequis et le niveau d’anglais de chaque cours."},{"id":"aalto","type":"research","logo":"aalto.png","city":"espoo","field":"stem","end":"2027-01-31T23:59:00+02:00","opens":"2027-01-07","url":"https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme","org":"Université Aalto","title":"Recherche d’été AScI 2027","detail":"Ouverture le 7 janvier pour douze semaines en Finlande de juin à août. Choisissez un projet et préparez lettre de motivation et relevé de notes."},{"id":"oist","type":"intern","logo":"oist.png","city":"okinawa","field":"stem","end":"2027-04-15T23:59:00+09:00","url":"https://www.oist.jp/admissions/research-internship/apply-research-internship","org":"OIST","title":"Stage de recherche automne 2027","detail":"Quatre à six mois entre octobre 2027 et mars 2028. Vérifiez les critères pour les deux dernières années de licence, les masters et les diplômés. La recommandation doit précéder l’envoi."},{"id":"science","type":"exchange","logo":"nus.png","city":"sg","field":"stem","season":"2027-02","archive":"2027-05-01","url":"https://www.science.nus.edu.sg/undergraduates/study-abroad-programmes/incoming/gssp/","org":"Université nationale de Singapour","title":"École d’été en sciences 2027","detail":"Cours du 28 juin au 16 juillet. Candidatures prévues de février à avril. Avoir validé deux semestres dans son université d’origine avant le début."},{"id":"yang","type":"research","logo":"sjtu2.png","city":"shanghai","field":"bio","url":"https://compbio.sjtu.edu.cn/openings_cn.html","org":"Université Jiao Tong de Shanghai","title":"Recherche en bioinformatique en licence","detail":"Le groupe de reconnaissance de formes et bioinformatique accueille toutes les filières de licence. Consultez les projets puis envoyez CV et notes au professeur Yang."},{"id":"ista","type":"intern","logo":"ista.png","city":"austria","field":"stem","yearRound":true,"url":"https://phd.pages.ista.ac.at/scientific-internships/","org":"ISTA","title":"Stages scientifiques toute l’année","detail":"Deux à douze mois en sciences, informatique ou mathématiques. Envoyez CV, motivation et disponibilités au responsable du groupe au moins deux mois avant."},{"id":"fass","type":"exchange","logo":"nus.png","city":"sg","field":"global","season":"2027-02","archive":"2027-06-29","url":"https://fass.nus.edu.sg/fasstrack/","org":"Université nationale de Singapour","title":"École d’été FASStrack Asia 2027","detail":"Du 29 juin au 16 juillet, étudiez l’Asie en sciences humaines et sociales. Certains cours prévoient des visites. Ouverture prévue en février."}]}</script>
+</body>
+</html>
