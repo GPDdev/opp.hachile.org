@@ -1,4 +1,4 @@
-'use strict';
+import { mountUniGun } from '../unigun.js';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => Array.from(document.querySelectorAll(selector));
@@ -26,25 +26,11 @@ const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${pat
 $$('[data-icon]').forEach(el => { el.outerHTML = icon(el.dataset.icon); });
 const esc = v => v.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const key = 'opp:saved:v1';
-let saved = new Set();
-function loadSaved() {
-  try {
-    const ids = JSON.parse(localStorage.getItem(key) || '[]');
-    saved = new Set(items.filter(o => ids.includes(o.id)).map(o => o.id));
-  } catch { /* Session-only bookmarks when storage is blocked. */ }
-}
-loadSaved();
-function toggleSaved(id) {
-  if (saved.has(id)) saved.delete(id);
-  else saved.add(id);
-  try { localStorage.setItem(key, JSON.stringify([...saved])); }
-  catch {
-    $('#toast').hidden = false;
-    setTimeout(() => { $('#toast').hidden = true; }, 4000);
-  }
+let saved = new Set(), synced = false, temporary;
+async function toggleSaved(id) {
   const focus = document.activeElement;
-  render();
-  if (focus?.dataset.save) {
+  if (!await account.toggle(id)) return;
+  if (focus?.dataset.save && document.activeElement === document.body) {
     const button = $('dialog[open] [data-save]') || $('#results [data-save="' + id + '"]');
     button?.focus({preventScroll:true});
   }
@@ -145,7 +131,6 @@ document.addEventListener('click', e => {
 modal.oncancel = e => {e.preventDefault();change({},'',true);};
 modal.onclick = e => { if(e.target === modal) change({},'',true); };
 window.addEventListener('popstate',()=>{readState();render();});
-window.addEventListener('storage',e=>{if(!e.key || e.key===key){loadSaved();render();}});
 
 // Date-only notices retain the host's local date. Do not invent a time for the UI.
 function limit(o, date = o.end) {
@@ -254,7 +239,7 @@ function render() {
   for(const b of $$('.types button')) b.setAttribute('aria-pressed',String(b.dataset.category===state.type));
   $('#intro').hidden = !agenda && !list;
   $('#intro h2').textContent=t[state.view];
-  $('#intro p').textContent=agenda ? t.dates : t.local;
+  $('#intro p').textContent=agenda ? t.dates : synced ? t.cloud : t.local;
   $('.sort').hidden=agenda;
   $('#sort').value=state.order;
   const fields=[t[state.city], t[state.field], state.dated && !agenda && t.only].filter(Boolean);
@@ -285,4 +270,23 @@ function render() {
   else if(modal.open) modal.close();
 }
 readState();
-render();
+const account = mountUniGun({
+  site:'opp', root:$('#unigun'), lang:locale === 'zh-Hant' ? 'fz' : locale,
+  valid:id => items.some(o => o.id === id),
+  read:() => temporary || JSON.parse(localStorage.getItem(key) || '[]'),
+  write(ids) {
+    try {
+      localStorage.setItem(key, JSON.stringify(ids));
+      temporary = null;
+    } catch {
+      temporary = ids;
+      $('#toast').hidden = false;
+      setTimeout(() => { $('#toast').hidden = true; }, 4000);
+    }
+  },
+  onChange(ids, user) {
+    saved = ids;
+    synced = Boolean(user);
+    render();
+  }
+});

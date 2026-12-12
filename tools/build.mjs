@@ -77,7 +77,7 @@ ${alternates}
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="preload" as="image" href="/assets/campus.webp">
 <script defer src="/assets/search.js"></script>
-<script defer src="/assets/app.js"></script>
+<script type="module" src="/assets/app.js"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -87,7 +87,9 @@ ${alternates}
     <button type="button" id="locale" aria-label="${t.language} — ${name}" aria-expanded="false" aria-controls="languages"><span data-icon="exchange"></span>${name}<span data-icon="down"></span></button>
     <div class="pop" id="languages" hidden>${options}</div>
   </div>
-</div></header>
+</div>
+<div id="unigun" class="wrap"></div>
+</header>
 <main>
   <section class="hero">
     <div class="wrap hero-in">

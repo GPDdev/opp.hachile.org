@@ -18,6 +18,10 @@ a:focus-visible,button:focus-visible,select:focus-visible,.sort:focus-within,#se
 svg{display:block;width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .wrap{width:min(1180px,90%);margin:auto}
 header{background:white;position:relative;z-index:5;border-bottom:1px solid #deeafa}
+.ug-account:not(:empty){display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 12px;min-height:44px;padding-bottom:10px;color:var(--muted);font-size:14px}
+.ug-account button{padding:6px 12px;border-radius:9px;background:var(--soft);color:var(--blue);font-weight:600}
+.ug-account button:hover{color:white;background:var(--blue)}
+.ug-user{display:block;max-width:min(100%,18em);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--blue);font-weight:600}
 .bar{display:flex;height:74px;align-items:center;gap:clamp(40px,6.2vw,94px)}
 .brand{font-size:23px;font-weight:700;letter-spacing:-.5px;line-height:1.25;gap:10px}
 .brand img{transform:rotate(1deg)}
